@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#00c28b"     # emerald
+backgroundColor = "#0a1020"  # deep navy
+secondaryBackgroundColor = "#141c30"  # card
+textColor = "#e6edf3"
+font = "sans serif"
